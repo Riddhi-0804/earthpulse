@@ -1,0 +1,6 @@
+{
+  "name": "EARTHPULSE",
+  "description": "Predict the Chain. Protect the Future. An AI-powered, multi-hazard environmental intelligence and decision support platform for authorities and disaster management organisations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
