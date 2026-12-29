@@ -7,10 +7,9 @@ import { MobileMenu } from './MobileMenu';
 
 interface NavbarProps {
   onAuthorityAccess: () => void;
-  onExplorePlatform: () => void;
 }
 
-export function Navbar({ onAuthorityAccess, onExplorePlatform }: NavbarProps) {
+export function Navbar({ onAuthorityAccess }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeSection, setActiveSection] = useState<string>('home');
@@ -134,20 +133,13 @@ export function Navbar({ onAuthorityAccess, onExplorePlatform }: NavbarProps) {
         </nav>
 
         {/* Actions */}
-        <div className="hidden lg:flex items-center lg:gap-3.5 xl:gap-5 shrink-0">
+        <div className="hidden lg:flex items-center shrink-0">
           <button
             type="button"
             onClick={onAuthorityAccess}
-            className="text-[13px] xl:text-[13.5px] font-medium text-[#E8EEE8]/85 hover:text-[#B7E47A] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-          >
-            Authority Access
-          </button>
-          <button
-            type="button"
-            onClick={onExplorePlatform}
             className="px-4 xl:px-4.5 py-2.5 rounded-lg border border-[#B7E47A]/55 bg-[#B7E47A]/12 text-[#E8EEE8] hover:bg-[#B7E47A] hover:text-[#071713] text-[12.5px] xl:text-[13px] font-medium transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer"
           >
-            Explore Platform
+            Authority Access
           </button>
         </div>
 
@@ -179,7 +171,6 @@ export function Navbar({ onAuthorityAccess, onExplorePlatform }: NavbarProps) {
         onClose={() => setMobileOpen(false)}
         onNavigate={handleLinkClick}
         onAuthorityAccess={onAuthorityAccess}
-        onExplorePlatform={onExplorePlatform}
       />
     </motion.header>
   );

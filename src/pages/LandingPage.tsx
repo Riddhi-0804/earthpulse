@@ -39,10 +39,7 @@ export function LandingPage() {
 
   return (
     <div className="min-h-screen bg-[#071713] text-[#E8EEE8]">
-      <Navbar
-        onAuthorityAccess={handleAuthorityAccess}
-        onExplorePlatform={() => scrollToSection('#our-intelligence')}
-      />
+      <Navbar onAuthorityAccess={handleAuthorityAccess} />
 
       <main>
         <Hero

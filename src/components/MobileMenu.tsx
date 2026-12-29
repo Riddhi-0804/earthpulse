@@ -8,7 +8,6 @@ interface MobileMenuProps {
   onClose: () => void;
   onNavigate: (href: string) => void;
   onAuthorityAccess: () => void;
-  onExplorePlatform: () => void;
 }
 
 export function MobileMenu({
@@ -17,7 +16,6 @@ export function MobileMenu({
   onClose,
   onNavigate,
   onAuthorityAccess,
-  onExplorePlatform,
 }: MobileMenuProps) {
   useEffect(() => {
     if (!open) return;
@@ -67,26 +65,16 @@ export function MobileMenu({
               );
             })}
 
-            <div className="pt-5 flex flex-col sm:flex-row gap-3">
+            <div className="pt-5 flex flex-col">
               <button
                 type="button"
                 onClick={() => {
                   onClose();
                   onAuthorityAccess();
                 }}
-                className="flex-1 min-h-[44px] py-3 px-4 rounded-lg border border-[rgba(164,185,154,0.28)] text-[#E8EEE8] text-[14px] font-medium hover:border-[#A4B99A]/60 transition-colors cursor-pointer"
+                className="w-full min-h-[44px] py-3 px-4 rounded-lg border border-[#B7E47A]/55 bg-[#B7E47A]/12 text-[#E8EEE8] hover:bg-[#B7E47A] hover:text-[#071713] text-[14px] font-medium transition-colors duration-200 cursor-pointer"
               >
                 Authority Access
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  onClose();
-                  onExplorePlatform();
-                }}
-                className="flex-1 min-h-[44px] py-3 px-4 rounded-lg bg-[#B7E47A] text-[#071713] text-[14px] font-semibold hover:bg-[#c8ef93] transition-colors cursor-pointer"
-              >
-                Explore Platform
               </button>
             </div>
           </nav>
